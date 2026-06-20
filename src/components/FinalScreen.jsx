@@ -76,7 +76,7 @@ function FinalScreen({ onRestart }) {
       <div className="final-poster-wrap">
         <div className="final-poster-glow" />
         <img
-          src="/final-poster.jpg"
+          src={`${import.meta.env.BASE_URL}final-poster.jpg`}
           alt="Happy Birthday"
           className="final-poster-img"
           draggable={false}
@@ -99,7 +99,7 @@ function FinalScreen({ onRestart }) {
         <div className="msg-overlay" onClick={() => setShowMsg(false)}>
           <div className="msg-overlay-card" onClick={e => e.stopPropagation()}>
             <button className="msg-close-btn" onClick={() => setShowMsg(false)}>×</button>
-            <img src="/msg-image.jpg" alt="Message" className="msg-overlay-img" draggable={false} />
+            <img src={`${import.meta.env.BASE_URL}msg-image.jpg`} alt="Message" className="msg-overlay-img" draggable={false} />
           </div>
         </div>
       )}

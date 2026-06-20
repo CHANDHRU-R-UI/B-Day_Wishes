@@ -36,7 +36,7 @@ function BirthdayScreen({ onNext }) {
     <div className="screen">
       <div className="birthday-screen">
         <div className="birthday-avatar">
-          <img src="/mem9.jpg" alt="Birthday Girl" />
+          <img src={`${import.meta.env.BASE_URL}mem9.jpg`} alt="Birthday Girl" />
         </div>
         <div className="birthday-title">Happy Birthday My<br />Girl 🤌🏻🤍</div>
         <div className="birthday-subtitle">Start Your Journey</div>

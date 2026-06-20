@@ -67,7 +67,7 @@ function LoadingScreen({ onComplete }) {
         >
           <div className="ls-card-glow" />
           <div className="ls-card-face">
-            <img src="/panda-thinking.png" alt="Thinking Panda" className="ls-panda-img" />
+            <img src={`${import.meta.env.BASE_URL}panda-thinking.png`} alt="Thinking Panda" className="ls-panda-img" />
           </div>
           <div className="ls-card-shine" />
 

@@ -1,18 +1,19 @@
 import { useState, useEffect, useRef } from 'react'
 import './MemoriesScreen.css'
 
+const BASE = import.meta.env.BASE_URL
 const memories = [
-  '/mem1.jpg',
-  '/mem2.jpg',
-  '/mem3.jpg',
-  '/mem4.jpg',
-  '/mem5.jpg',
-  '/mem6.jpg',
-  '/mem7.jpg',
-  '/mem8.jpg',
-  '/mem9.jpg',
-  '/mem10.jpg',
-  '/mem11.jpg',
+  `${BASE}mem1.jpg`,
+  `${BASE}mem2.jpg`,
+  `${BASE}mem3.jpg`,
+  `${BASE}mem4.jpg`,
+  `${BASE}mem5.jpg`,
+  `${BASE}mem6.jpg`,
+  `${BASE}mem7.jpg`,
+  `${BASE}mem8.jpg`,
+  `${BASE}mem9.jpg`,
+  `${BASE}mem10.jpg`,
+  `${BASE}mem11.jpg`,
 ]
 
 const TOTAL = memories.length

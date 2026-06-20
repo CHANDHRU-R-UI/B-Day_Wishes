@@ -65,7 +65,7 @@ function LockScreen({ onUnlock }) {
       <div className="lock-card">
         <div className="lock-heart">❤️</div>
         <div className="profile-pic" onClick={showPasskey}>
-          <img src="/mem9.jpg" alt="Profile" />
+          <img src={`${import.meta.env.BASE_URL}mem9.jpg`} alt="Profile" />
         </div>
         <div className="locked-title">LOCKED</div>
         <div className="hint-text">Hint - Click on picture to know passkey !</div>

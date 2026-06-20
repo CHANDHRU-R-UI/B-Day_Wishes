@@ -42,7 +42,7 @@ function StartScreen({ onStart }) {
               }}
             />
           ))}
-          <img src="/panda-sleeping.png" alt="Sleeping Panda" />
+          <img src={`${import.meta.env.BASE_URL}panda-sleeping.png`} alt="Sleeping Panda" />
         </div>
         <div className="start-subtitle">I made something special for you...</div>
         <button className="btn-glow" onClick={onStart}>START ◕‿◕</button>
