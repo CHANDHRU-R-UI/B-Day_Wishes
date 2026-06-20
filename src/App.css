@@ -1,0 +1,102 @@
+.app-container {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+}
+
+.screen {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(ellipse at top, rgba(139, 0, 0, 0.3), transparent 70%),
+              radial-gradient(ellipse at bottom, rgba(50, 0, 0, 0.2), transparent 70%);
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Shared Components */
+.btn-glow {
+  padding: 16px 50px;
+  border-radius: 50px;
+  background: rgba(255, 100, 100, 0.1);
+  border: 1px solid rgba(255, 100, 100, 0.3);
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 100, 100, 0.1);
+}
+
+.btn-glow:hover {
+  background: rgba(255, 100, 100, 0.2);
+  box-shadow: 0 0 40px rgba(255, 100, 100, 0.3);
+  transform: translateY(-2px);
+}
+
+/* ── Responsive – Mobile First ───────────────── */
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .screen {
+    padding: 12px;
+    justify-content: flex-start;
+    padding-top: 30px;
+    min-height: 100dvh;
+  }
+
+  .btn-glow {
+    padding: 14px 36px;
+    font-size: 15px;
+    letter-spacing: 3px;
+  }
+
+  /* Lock Screen */
+  .locked-title  { font-size: 34px !important; letter-spacing: 5px !important; }
+  .key           { font-size: 20px !important; border-radius: 14px !important; }
+  .lock-card     { padding: 28px 20px !important; }
+
+  /* Birthday */
+  .birthday-title{ font-size: 28px !important; }
+  .stat-number   { font-size: 44px !important; }
+  .age-stats     { gap: 20px !important; }
+
+  /* Start */
+  .start-title   { font-size: 32px !important; }
+  .start-panda-container { width: 170px !important; height: 170px !important; }
+
+  /* Memories */
+  .memories-title{ font-size: 30px !important; }
+  .memory-card   { flex: 0 0 240px !important; height: 320px !important; }
+
+  /* Message */
+  .message-card  { padding: 24px 16px !important; }
+
+  /* Loading 3D scene */
+  .ls-card       { width: 160px !important; height: 160px !important; }
+  .ls-rings      { width: 240px !important; height: 240px !important; }
+  .ls-title      { font-size: 18px !important; min-width: 200px !important; }
+  .ls-progress-track { width: 190px !important; }
+}
+
+/* Very small phones (≤ 360px) */
+@media (max-width: 360px) {
+  .locked-title  { font-size: 28px !important; letter-spacing: 4px !important; }
+  .stat-number   { font-size: 38px !important; }
+  .age-stats     { gap: 14px !important; }
+  .start-title   { font-size: 26px !important; }
+  .memory-card   { flex: 0 0 200px !important; height: 280px !important; }
+  .ls-card       { width: 140px !important; height: 140px !important; }
+  .ls-progress-track { width: 160px !important; }
+}
+

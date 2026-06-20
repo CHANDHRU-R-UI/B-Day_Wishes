@@ -1,0 +1,127 @@
+/* ══════════════════════════════════════════════
+   START SCREEN  –  Original Dark Colors
+══════════════════════════════════════════════ */
+
+.start-screen { text-align: center; }
+
+.start-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #ff9999;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+.start-title .flower { font-size: 36px; }
+
+.start-divider {
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ff6b6b, transparent);
+  margin: 20px auto;
+}
+
+/* ── Panda Container ─────────────────────────── */
+.start-panda-container {
+  width: 200px; height: 200px;
+  margin: 30px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.start-panda-container .panda-aura {
+  position: absolute;
+  inset: -35px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,100,100,0.3) 0%, rgba(255,80,120,0.1) 55%, transparent 75%);
+  filter: blur(20px);
+  z-index: 0;
+  pointer-events: none;
+  animation: aura-idle 3.5s ease-in-out infinite;
+  transition: all 0.3s ease;
+}
+.start-panda-container.touched .panda-aura {
+  background: radial-gradient(circle, rgba(255,255,255,0.95) 0%, rgba(255,120,220,0.75) 35%, rgba(255,60,150,0.3) 65%, transparent 80%);
+  filter: blur(24px);
+  animation: aura-burst 0.7s ease-out forwards;
+}
+
+/* Pulsing ring */
+.panda-ring {
+  position: absolute;
+  inset: -15px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 100, 100, 0.22);
+  z-index: 1;
+  pointer-events: none;
+  animation: ring-pulse 2s ease-out infinite;
+}
+.start-panda-container.touched .panda-ring {
+  animation: ring-burst 0.7s ease-out forwards;
+  border-color: rgba(255,160,220,0.7);
+}
+
+.start-panda-container img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 0 20px rgba(255, 100, 100, 0.3));
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.start-panda-container:hover img {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 30px rgba(255, 120, 150, 0.65));
+}
+.start-panda-container.touched img {
+  transform: scale(0.96);
+  filter: drop-shadow(0 0 45px rgba(255, 210, 255, 0.95));
+}
+
+/* Sparks */
+.start-panda-container .panda-spark {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 9px; height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 30%, rgba(255,160,230,0.6) 70%, transparent 100%);
+  box-shadow: 0 0 10px 4px rgba(255,160,230,0.8), 0 0 22px 7px rgba(255,80,180,0.4);
+  z-index: 3;
+  pointer-events: none;
+  animation: spark-burst 0.7s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes aura-idle {
+  0%,100% { opacity: 0.5;  transform: scale(1);    }
+  50%      { opacity: 0.85; transform: scale(1.13); }
+}
+@keyframes aura-burst {
+  0%   { opacity: 0.7; transform: scale(1);    }
+  30%  { opacity: 1;   transform: scale(1.4);  }
+  100% { opacity: 0;   transform: scale(1.65); }
+}
+@keyframes ring-pulse {
+  0%   { transform: scale(0.85); opacity: 1; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+@keyframes ring-burst {
+  0%   { transform: scale(0.9);  opacity: 1; border-width: 3px; }
+  100% { transform: scale(1.75); opacity: 0; border-width: 1px; }
+}
+@keyframes spark-burst {
+  0%   { opacity: 1; transform: rotate(var(--r,0deg)) translateX(0px)           scale(1);   }
+  60%  { opacity: 1; transform: rotate(var(--r,0deg)) translateX(var(--d,90px)) scale(1.3); }
+  100% { opacity: 0; transform: rotate(var(--r,0deg)) translateX(var(--d,90px)) scale(0);   }
+}
+
+.start-subtitle {
+  font-family: 'Great Vibes', cursive;
+  font-size: 24px;
+  color: rgba(255, 200, 200, 0.7);
+  margin-bottom: 40px;
+}

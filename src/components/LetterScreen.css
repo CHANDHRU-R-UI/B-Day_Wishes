@@ -1,0 +1,72 @@
+.letter-screen {
+  text-align: center;
+}
+
+.letter-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #ff9999;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.letter-subtitle {
+  font-family: 'Great Vibes', cursive;
+  font-size: 20px;
+  color: rgba(255, 200, 200, 0.6);
+  margin-bottom: 40px;
+}
+
+.envelope {
+  width: 280px;
+  height: 200px;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer;
+  perspective: 1000px;
+}
+
+.envelope-body {
+  width: 100%;
+  height: 100%;
+  background: rgba(40, 15, 15, 0.8);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 100, 100, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s;
+  position: relative;
+  overflow: hidden;
+}
+
+.envelope:hover .envelope-body {
+  box-shadow: 0 0 40px rgba(255, 100, 100, 0.2);
+}
+
+.envelope-heart {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 100, 100, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+}
+
+.envelope:hover .envelope-heart {
+  transform: scale(1.1);
+  border-color: #ff6b6b;
+  box-shadow: 0 0 20px rgba(255, 100, 100, 0.3);
+}
+
+.envelope-text {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: rgba(255, 200, 200, 0.6);
+  text-transform: uppercase;
+}
